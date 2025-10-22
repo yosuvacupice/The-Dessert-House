@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dessert house</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- ===================== HEADER ================= -->
+    <header>
+        <div class="header_container">
+            <div class="header_container_left">
+                <img src="assets/Group 8.png" alt="Logo" onclick="window.location.href='index.html'">
+                <h2>The Dessert House</h2>
+            </div>
+            <div class="header_container_right">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li id="desserts-open-div"><a href="#">Desserts</a></li>
+                    <div id="desserts-div" class="hidden">
+                        <ul>
+                            <li><a href="#">All Desserts</a></li>
+                            <li><a href="#">Pastry</a></li>
+                            <li><a href="#">Brownnies</a></li>
+                            <li><a href="#">Tart</a></li>
+                            <li><a href="#">Tea Cake</a></li>
+                            <li><a href="#">Cup Cake</a></li>
+                            <li><a href="#">Jar Cake</a></li>
+                            <li><a href="#">Combos</a></li>
+                        </ul>
+                    </div>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="header_search_box">
+                    <input type="text" placeholder="Search" id="search-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <div class="header_search_suggestion" id="header-search-suggestion">
+                        <div>
+                            <button onclick="window.location.href='brownies.html'">Brownies</button>
+                            <button onclick="window.location.href='pastries.html'">Pastry</button>
+                        </div>
+                        <div>
+                            <button onclick="window.location.href='cup.html'">Cup cake</button>
+                            <button onclick="window.location.href='tart.html'">Tart</button>
+                        </div>
+                        <div>
+                            <button onclick="window.location.href='tea.html'">Tea cake</button>
+                            <button onclick="window.location.href='jar.html'">Jar cake</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="header_button" id="header-open-login">Log In / Sign Up</button>
+                <div id="header-open-login-popup">
+                    <div class="header_login_content">
+                        <span id="header-login-closeBtn">&times;</span>
+                        <h2>Login / Sign Up</h2>
+                        <input type="email" placeholder="Enter Email ID" id="header-login-change-placeholder-txt">
+                        <div class="header_login_change">
+                            <button class="header_login_change_btn" id="header-login-change-txt">With Mobile</button>
+                        </div>
+                        <button>Get OTP<i class="fa-solid fa-arrow-right"></i></button>
+                        <p>
+                            By continuing I agree to the Dessert House's Terms and Conditions and Privacy Policy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== ABOUT SECTION 1 ================= -->
+    <div class="about_section_1">
+        <h2>About Us</h2>
+        <h3>Food of The Gods, Freshly Baked!</h3>
+        <p>
+            Since 2024, we've been serving our guests the best quality treats, <br>
+            traditionally made and presented with care.
+        </p>
+    </div>
+
+    <!-- ===================== ABOUT SECTION 2 ================= -->
+    <div class="about_section_2_container">
+        <div class="about_section_2_part_1">
+            <div class="about_section_2_part_1_top">
+                <h2>AUTHENTIC RECIPES</h2>
+                <p>
+                    Our products are based on traditional home-style recipes using fresh ingredients.
+                </p>
+            </div>
+            <div class="about_section_2_part_1_bottom">
+                <h2>BAKED WITH LOVE</h2>
+                <p>
+                    Our passion for baking is poured into every recipe, serving smiles on aplate everyday. 
+                </p>
+            </div>
+        </div>
+        <div class="about_section_2_part_2">
+            <img src="assets/about_desser_house_image.png" alt="Dessert House">
+        </div>
+        <div class="about_section_2_part_3">
+            <div class="about_section_2_part_3_top">
+                <h2>COMMITTED TO QUALITY</h2>
+                <p>
+                    From our ingredients to our kitchen operations and guest services, we always prioritize quality.
+                </p>
+            </div>
+            <div class="about_section_2_part_3_bottom">
+                <h2>HONESTLY PRICED</h2>
+                <p>We constantly strive to offer the best products at the right prices.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== ABOUT SECTION 3 ================= -->
+    <div class="about_section_3">
+        <p>
+            "The dessert house" would be a dedicated establishment for sweet foods and indulgent range of <br> offerings that include brownies, cakes, desserts, chocolates, breads, and savouries.
+        </p>
+        <p>
+            From our humble beginnings in 2024, when the first The dessert house pastry store opened its doors <br> at the place of Karaikudi, Tamil Nadu, India, we've grown to become a Pan-India chain of patisseries <br> with stores in over 10 cities.
+        </p>
+        <p>
+            Our mission is to spread happiness by serving smiles on a plate, and this journey continues as we open <br> The dessert house patisseries across the country.
+        </p>
+    </div>
+
+    <!-- ===================== ABOUT SECTION 4 ================= -->
+    <div class="about_section_4">
+        <div class="about_section_4_container">
+            <div class="about_section_4_left">
+                <p>
+                    We as a brand believe in the power of wishes.
+                </p>
+                <h2>
+                    Remember the days when you believed anything was possible?
+                </h2>
+                <p>
+                    When dreams felt like they were within reach? We want to bring that sense of wonder back to your life. 
+                </p>
+                <p>
+                    With every cake we create, we aim to spark joy and remind you that dreams do come true.
+                </p>
+                <p>
+                    At the heart of our journey is constant innovation. Our in-house R & D centre helps us discover new flavours, reimagine classic desserts, and craft experiences that delight with every bite.
+                </p>
+                <p>
+                    This commitment to creativity and quality has not only won hearts but also earned us industry recognition, including winning the Swiggy Award for Best Dessert Brand a milestone that sweetly affirms our mission.
+                </p>
+            </div>
+            <div class="about_section_4_right">
+                <img src="assets/about_section_4_image.png" alt="About Section 4 Image">
+            </div>
+        </div>
+        <div class="about_section_4_round">
+            <img src="assets/section_3_round_image.png" alt="Round Image">  
+        </div>
+    </div>
+
+    <!-- ===================== ABOUT SECTION 5 ================= -->
+    <div class="about_section_5">
+        <div>
+            <img src="assets/about_section_5_chef_image.png" alt="Chef Image">
+            <h2>Founded in 2024</h2>
+        </div>
+        <div>
+            <img src="assets/about_section_5_location_image.png" alt="Location Image">
+            <h2>10 Cities</h2>
+        </div>
+        <div>
+            <img src="assets/about_section_5_gift_image.png" alt="Gift Image">
+            <h2>20+ Unique Desserts</h2>
+        </div>
+    </div>
+
+    <!-- ===================== FOOTER ================= -->
+    <footer>
+        <div class="footer_section_1_container">
+            <h2>Quick Links</h2>
+            <div class="header_section_2_waves"></div>
+        </div>
+        <div class="footer_section_2_container">
+            <img src="assets/footer_background_image.png" alt="Footer Background">
+            <div class="footer_section_2_part_1">
+                <img src="assets/Group 8.png" alt="Logo" onclick="window.location.href='index.html'">
+                <h2>The Dessert House</h2>
+            </div>
+            <div class="footer_section_2_part_2">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Desserts</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer_section_2_part_3">
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms and Conditions</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer_section_2_part_4">
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>+91 987 654 3210</h3>
+                </div>
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>Contact@thedesserthouse.in</h3>
+                </div>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-youtube" style="color: red;"></i>
+                    <i class="fa-brands fa-facebook" style="color: #1877f2;"></i>
+                    <i class="fa-brands fa-square-instagram" style="color: #fb5245;"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_section_3_container">
+            <p>2024@thedesserthousein</p>
+        </div>
+    </footer>
+
+    <!-- ==================== JS ================= -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dessert house</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body.contact_section_no-scroll {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <!-- ===================== HEADER ================= -->
+    <header>
+        <div class="header_container">
+            <div class="header_container_left">
+                <img src="assets/Group 8.png" alt="Logo" onclick="window.location.href='index.html'">
+                <h2>The Dessert House</h2>
+            </div>
+            <div class="header_container_right">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li id="desserts-open-div"><a href="#">Desserts</a></li>
+                    <div id="desserts-div" class="hidden">
+                        <ul>
+                            <li><a href="desserts.html">All Desserts</a></li>
+                            <li><a href="pastries.html">Pastry</a></li>
+                            <li><a href="brownies.html">Brownies</a></li>
+                            <li><a href="tart.html">Tart</a></li>
+                            <li><a href="tea.html">Tea Cake</a></li>
+                            <li><a href="cup.html">Cup Cake</a></li>
+                            <li><a href="jar.html">Jar Cake</a></li>
+                            <li><a href="combos.html">Combos</a></li>
+                        </ul>
+                    </div>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="header_search_box">
+                    <input type="text" placeholder="Search" id="search-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <div class="header_search_suggestion" id="header-search-suggestion">
+                        <div>
+                            <button onclick="window.location.href='brownies.html'">Brownies</button>
+                            <button onclick="window.location.href='pastries.html'">Pastry</button>
+                        </div>
+                        <div>
+                            <button onclick="window.location.href='cup.html'">Cup cake</button>
+                            <button onclick="window.location.href='tart.html'">Tart</button>
+                        </div>
+                        <div>
+                            <button onclick="window.location.href='tea.html'">Tea cake</button>
+                            <button onclick="window.location.href='jar.html'">Jar cake</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="header_button" id="header-open-login">Log In / Sign Up</button>
+                <div id="header-open-login-popup">
+                    <div class="header_login_content">
+                        <span id="header-login-closeBtn">&times;</span>
+                        <h2>Login / Sign Up</h2>
+                        <input type="email" placeholder="Enter Email ID" id="header-login-change-placeholder-txt">
+                        <div class="header_login_change">
+                            <button class="header_login_change_btn" id="header-login-change-txt">With Mobile</button>
+                        </div>
+                        <button>Get OTP<i class="fa-solid fa-arrow-right"></i></button>
+                        <p>
+                            By continuing I agree to the Dessert House's Terms and Conditions and Privacy Policy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== CONTACT SECTION 1 ================= -->
+    <div class="contact_section">
+        <h2>Contact</h2>
+        <p>
+            We would love to hear from you. Share your thoughts and queries with us!
+        </p>
+        <div class="contact_section_container">
+            <div class="contact_section_left">
+                <div class="contact_section_left_flex">
+                    <div>
+                        <h2>Name <span>*</span></h2>
+                        <input type="text">
+                    </div>
+                    <div>
+                        <h2>Mobile No <span>*</span></h2>
+                        <input type="number">
+                    </div>
+                </div>
+                <div class="contact_section_left_flex">
+                    <div>
+                        <h2>Email ID <span>*</span></h2>
+                        <input type="email">
+                    </div>
+                    <div>
+                        <h2>City <span>*</span></h2>
+                        <input type="text">
+                    </div>
+                </div>
+                <h2>Subject <span>*</span></h2>
+                <input type="text">
+                <h2>Message <span>*</span></h2>
+                <textarea></textarea>
+                <div class="contact_section_left_button">
+                    <button id="contact_section_openBtn">Submit</button>
+                </div>
+                <div id="contact_section_popup" class="contact_section_popup">
+                    <div class="contact_section_popup_content">
+                        <button id="contact_section_closeBtn">&times;</button>
+                        <h2>Thanks For Your Approach</h2>
+                        <p>
+                            Your Request has been submitted successfully. Our Team Will be contact you soon. 
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact_section_right">
+                <img src="assets/address_image.png" alt="Address Image">
+                <div>
+                    <h2>The Dessert House</h2>
+                    <h3>Registered Address:</h3>
+                    <p>No. 123, Karaikudi, Tamil Nadu, India.</p>
+                </div>
+                <div>
+                    <h3>Branches:</h3>
+                    <p>
+                        Sivagangai, Pudukottai, Madurai, Tiruchirapalli, Thanjavur, Thirunelveli, Vilupuram, Chennai, Coimbatore.
+                    </p>
+                </div>
+                <div>
+                    <h3>Contact Details</h3>
+                    <p>
+                        +91-987 654 3210
+                    </p>
+                    <a href="#">contact@thedesserthouse.in.</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== FOOTER ================= -->
+    <footer>
+        <div class="footer_section_1_container">
+            <h2>Quick Links</h2>
+            <div class="header_section_2_waves"></div>
+        </div>
+        <div class="footer_section_2_container">
+            <img src="assets/footer_background_image.png" alt="Footer Background">
+            <div class="footer_section_2_part_1">
+                <img src="assets/Group 8.png" alt="Logo" onclick="window.location.href='index.html'">
+                <h2>The Dessert House</h2>
+            </div>
+            <div class="footer_section_2_part_2">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="desserts.html">Desserts</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer_section_2_part_3">
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms and Conditions</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer_section_2_part_4">
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>+91 987 654 3210</h3>
+                </div>
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>Contact@thedesserthouse.in</h3>
+                </div>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-youtube" style="color: red;"></i>
+                    <i class="fa-brands fa-facebook" style="color: #1877f2;"></i>
+                    <i class="fa-brands fa-square-instagram" style="color: #fb5245;"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_section_3_container">
+            <p>2024@thedesserthousein</p>
+        </div>
+    </footer>
+
+    <!-- ==================== JS ================= -->
+    <script src="script.js"></script>
+</body>
+</html>

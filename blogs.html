@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dessert house</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- ===================== HEADER ================= -->
+    <header>
+        <div class="header_container">
+            <div class="header_container_left">
+                <img src="assets/Group 8.png" alt="Logo" onclick="window.location.href='index.html'">
+                <h2>The Dessert House</h2>
+            </div>
+            <div class="header_container_right">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li id="desserts-open-div"><a href="#">Desserts</a></li>
+                    <div id="desserts-div" class="hidden">
+                        <ul>
+                            <li><a href="desserts.html">All Desserts</a></li>
+                            <li><a href="pastries.html">Pastry</a></li>
+                            <li><a href="brownies.html">Brownies</a></li>
+                            <li><a href="tart.html">Tart</a></li>
+                            <li><a href="tea.html">Tea Cake</a></li>
+                            <li><a href="cup.html">Cup Cake</a></li>
+                            <li><a href="jar.html">Jar Cake</a></li>
+                            <li><a href="combos.html">Combos</a></li>
+                        </ul>
+                    </div>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="header_search_box">
+                    <input type="text" placeholder="Search" id="search-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <div class="header_search_suggestion" id="header-search-suggestion">
+                        <div>
+                            <button onclick="window.location.href='brownies.html'">Brownies</button>
+                            <button onclick="window.location.href='pastries.html'">Pastry</button>
+                        </div>
+                        <div>
+                            <button onclick="window.location.href='cup.html'">Cup cake</button>
+                            <button onclick="window.location.href='tart.html'">Tart</button>
+                        </div>
+                        <div>
+                            <button onclick="window.location.href='tea.html'">Tea cake</button>
+                            <button onclick="window.location.href='jar.html'">Jar cake</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="header_button" id="header-open-login">Log In / Sign Up</button>
+                <div id="header-open-login-popup">
+                    <div class="header_login_content">
+                        <span id="header-login-closeBtn">&times;</span>
+                        <h2>Login / Sign Up</h2>
+                        <input type="email" placeholder="Enter Email ID" id="header-login-change-placeholder-txt">
+                        <div class="header_login_change">
+                            <button class="header_login_change_btn" id="header-login-change-txt">With Mobile</button>
+                        </div>
+                        <button>Get OTP<i class="fa-solid fa-arrow-right"></i></button>
+                        <p>
+                            By continuing I agree to the Dessert House's Terms and Conditions and Privacy Policy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== BLOGS SECTION 1 ================= -->
+    <div class="blog_section_1">
+        <h2>Blogs</h2>
+        <div class="blog_section_container">
+            <div class="blog_section_left">
+                <img src="assets/image 2.png" alt="Blog Section 1 Image">
+                <h2>29th July, 2025</h2>
+                <h2>
+                    Raksha Bandhan Celebration Ideas to Make the Day Truly Memorable
+                </h2>
+            </div>
+            <div class="blog_section_right">
+                <div class="blog_section_right_open_container" id="blog-section-1-right-open-container">
+                    <h3>Raksha Bandhan Celebration Ideas to Make the Day Truly Memorable</h3>
+                    <p>
+                        Raksha Bandhan is not just about tying a Rakhi on your brother’s wrist; it's about cherishing the special sibling bond you have with them. No matter if you live in the same house or in different cities, celebrating Raksha Bandhan deepens your connection. It's an opportunity to slow down and express love to your siblings.
+                    </p>
+                    <p>
+                        Why not try something different this year? Whether you are celebrating in person or online, we've compiled a list of thoughtful Rakhi celebration ideas, including online Rakhi celebration ideas and gifting suggestions to make your Raksha Bandhan special.
+                    </p>
+                    <h2>Personalised Rakhi and Sweet Delight</h2>
+                    <p>
+                        This one is one of the most heartfelt and creative Rakhi ideas. Make a Rakhi by yourself or customise one you've bought. Pair it with Theobroma’s Raksha Bandhan Chocolate Rochers Gift Box or Raksha Bandhan Mithai Confectionery Box and a thoughtful card. It is a tiny yet kind gesture (and tasty).
+                    </p>
+                    <h2>Cakes That Say It All</h2>
+                    <div class="blog_section_right_open_button">
+                        <button id="blog-section-1-open-btn">Click to Read</button>
+                    </div>
+                </div>
+                <div class="blog_section_right_close_container" id="blog-section-1-right-close-container">
+                    <h3>Raksha Bandhan Celebration Ideas to Make the Day Truly Memorable</h3>
+                    <p>
+                        Raksha Bandhan is not just about tying a Rakhi on your brother’s wrist; it's about cherishing the special sibling bond you have with them. No matter if you live in the same house or in different cities, celebrating Raksha Bandhan deepens your connection. It's an opportunity to slow down and express love to your siblings.
+                    </p>
+                    <p>
+                        Why not try something different this year? Whether you are celebrating in person or online, we've compiled a list of thoughtful Rakhi celebration ideas, including online Rakhi celebration ideas and gifting suggestions to make your Raksha Bandhan special.
+                    </p>
+                    <p>
+                        Personalised Rakhi and Sweet Delight
+                    </p>
+                    <p>
+                        This one is one of the most heartfelt and creative Rakhi ideas. Make a Rakhi by yourself or customise one you've bought. Pair it with The Dessert House’s Raksha Bandhan Chocolate Rochers Gift Box or Raksha Bandhan Mithai Confectionery Box and a thoughtful card. It is a tiny yet kind gesture (and tasty).
+                    </p>
+                    <p>
+                        Cakes That Say It All
+                    </p>
+                    <p>
+                        If food is your love language, a special cake is an absolute must-have. Try The Dessert House's Raksha Bandhan Kunafa Cake for a fusion touch Dubai-style, or our Raksha Bandhan Mix Berry Chocolate Cake for those who want a classic with a fruity punch.
+                    </p>
+                    <p>
+                        Too far away? Just order the cake online from our vast menu of delectable cakes and send the love to where they live. It's one of the best online Rakhi celebration ideas for siblings who live away.
+                    </p>
+                    <p>
+                        What better way than to dress in comfortable PJs and watch your favourite movies together! And to go perfectly well with the movie, serve the The Dessert House dessert board made with cupcakes, pastries, cookies, and don’t forget the gift—the Raksha Bandhan Mini Brownies Gift Box. For a more luxurious feel, consider gifting our Raksha Bandhan Celebration Gift Hamper Box.
+                    </p>
+                    <p>
+                        Virtual Celebrations with a Delicious Touch
+                    </p>
+                    <p>
+                        Not together with your sibling this Rakhi? Not a problem. Opt for virtual Rakhi celebration ideas such as a surprise doorstep delivery of the Rakhi, Raksha Bandhan Premium Gift Hamper Basket, and a cake. Simply buy cake online from The Dessert House. With a video call, a shared playlist, and dessert in hand, you'll feel closer in no time.
+                    </p>
+                    <p>
+                        Perfect Gift Hamper Exchange
+                    </p>
+                    <p>
+                        Up your gift-giving game with The Dessert House's limited-edition hampers and boxes. Whether you are going simple or crazy premium, you'll find something perfect:
+                    </p>
+                    <p>
+                        Gift Bags
+                    </p>
+                    <p>
+                        Raksha Bandhan Premium Gift Hamper Bag <br>
+                        Raksha Bandhan Luxury Gift Hamper Bag <br>
+                        Raksha Bandhan Indulgence Gift Hamper Bag
+                    </p>
+                    <p>
+                        Gift Boxes
+                    </p>
+                    <p>
+                        Raksha Bandhan Celebration Gift Hamper Box <br>
+                        Raksha Bandhan Premium Gift Hamper Box <br>
+                        Raksha Bandhan Luxury Gift Hamper Box <br>
+                        Raksha Bandhan Indulgence Gift Hamper Box
+                    </p>
+                    <p>
+                        Gift Hamper Baskets
+                    </p>
+                    <p>
+                        Raksha Bandhan Luxury Gift Hamper Basket <br>
+                        Raksha Bandhan Indulgence Gift Hamper Basket 
+                    </p>
+                    <p>
+                        Each one is personalised to reflect your bond and includes luxury treats such as brownies, chocolates, and gourmet snacks.
+                    </p>
+                    <p>
+                        Note: Our Raksha Bandhan special products will only be available for a short time, from August 1st to August 11th, 2025. Shop soon to surprise your loved ones with our limited period festive delights!
+                    </p>
+                    <div class="blog_section_right_close_button">
+                        <button id="blog-section-1-close-btn">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== BLOGS SECTION 2 ================= -->
+    <div class="blog_section_2">
+        <div class="blog_section_container">
+            <div class="blog_section_left">
+                <img src="assets/image 4.png" alt="Blog Section 2 Image">
+                <h2>29th July, 2025</h2>
+                <h2>Happy Wife Day Quotes, Wishes & Messages to Make Her Smile</h2>
+            </div>
+            <div class="blog_section_right">
+                <div class="blog_section_right_open_container" id="blog-section-2-right-open-container">
+                    <h3>Happy Wife Day Quotes, Wishes & Messages to Make Her Smile</h3>
+                    <p>
+                        Every love story is unique, but the bond between a husband and wife is something truly timeless. Wife’s Day is the perfect moment to pause, appreciate, and remind her how much she means to you. Words have a way of reaching the heart like nothing else, and sometimes a simple line can carry the weight of a thousand emotions. Whether you’re looking for Happy Wife Day quotes, heartfelt wishes, or short and sweet messages, here’s a collection to help you put your feelings into words.
+                    </p>
+                    <h2>Happy Wife Day Quotes</h2>
+                    <p>
+                        Here are some thoughtful wife day quotes you can share to express your gratitude and admiration:
+                    </p>
+                    <p>
+                        “A wife is not just a partner; she is the heart of the home and the soul of love.” <br>
+                        “Behind every happy man is a wife who believed in him even when he doubted himself.” <br>
+                        “A good wife brings joy to your life, strength to your struggles, and peace to your soul.” <br>
+                        “Marriage isn’t about finding someone you can live with—it’s about finding someone you can’t live without. That’s my wife.” <br>
+                        “A wife’s love is the most beautiful chapter in a man’s story.”
+                    </p>
+                    <div class="blog_section_right_open_button">
+                        <button id="blog-section-2-open-btn">Click to Read</button>
+                    </div>
+                </div>
+                <div class="blog_section_right_close_container" id="blog-section-2-right-close-container">
+                    <h3>Happy Wife Day Quotes, Wishes & Messages to Make Her Smile</h3>
+                    <p>
+                        Every love story is unique, but the bond between a husband and wife is something truly timeless. Wife’s Day is the perfect moment to pause, appreciate, and remind her how much she means to you. Words have a way of reaching the heart like nothing else, and sometimes a simple line can carry the weight of a thousand emotions. Whether you’re looking for Happy Wife Day quotes, heartfelt wishes, or short and sweet messages, here’s a collection to help you put your feelings into words.Every love story is unique, but the bond between a husband and wife is something truly timeless. Wife’s Day is the perfect moment to pause, appreciate, and remind her how much she means to you. Words have a way of reaching the heart like nothing else, and sometimes a simple line can carry the weight of a thousand emotions. Whether you’re looking for Happy Wife Day quotes, heartfelt wishes, or short and sweet messages, here’s a collection to help you put your feelings into words.
+                    </p>
+                    <h2>Happy Wife Day Quotes</h2>
+                    <p>
+                        Here are some thoughtful wife day quotes you can share to express your gratitude and admiration:
+                    </p>
+                    <p>
+                        “A wife is not just a partner; she is the heart of the home and the soul of love.” <br>
+                        “Behind every happy man is a wife who believed in him even when he doubted himself.” <br>
+                        “A good wife brings joy to your life, strength to your struggles, and peace to your soul.” <br>
+                        “Marriage isn’t about finding someone you can live with—it’s about finding someone you can’t live without. That’s my wife.” <br>
+                        “A wife’s love is the most beautiful chapter in a man’s story.”
+                    </p>
+                    <h2>Romantic Wife Day Quotes</h2>
+                    <p>
+                        If you want to add a little romance to her day, these words say it all:
+                    </p>
+                    <p>
+                        “My wife, my love, my forever—Happy Wife’s Day to the one who completes me.” <br>
+                        “Every love song suddenly makes sense when I think of you, my wife.” <br>
+                        “You are the wish I never knew I made but the one that came true anyway.” <br>
+                        “My favourite place in the world is by your side. Happy Wife’s Day.”
+                    </p>
+                    <h2>Wife Day Wishes</h2>
+                    <p>
+                        Simple wishes go a long way in making her feel loved. Here are some warm and heartfelt wife day wishes:
+                    </p>
+                    <p>
+                        “Happy Wife’s Day to the woman who makes my life brighter every single day.” <br>
+                        “You are not just my wife, you’re my best friend and greatest blessing. Wishing you endless happiness today and always.” <br>
+                        “To my partner in love and in life—Happy Wife’s Day. Thank you for being everything I needed and more.” <br>
+                        “On Wife’s Day, I want you to know that no words can truly capture my love for you, but I’ll spend my life trying.” <br>
+                        “Wishing the most wonderful woman I know a Happy Wife’s Day. You deserve the world and more.”
+                    </p>
+                    <h2>Short Wife Day Messages</h2>
+                    <p>
+                        Sometimes short and sweet is just right. These wife day messages can fit into a text, note, or card:
+                    </p>
+                    <p>
+                        “Happy Wife’s Day, my love. You’re my forever.” <br>
+                        “To my heart, my soul, my wife—thank you for being you.” <br>
+                        “Life is beautiful because you’re in it. Happy Wife’s Day.” <br>
+                        “Every day with you feels like a gift. Today is my turn to celebrate you.” <br>
+                        “Happy Wife’s Day. You’re the reason my world feels complete.”
+                    </p>
+                    <h2>Funny Wife Day Quotes</h2>
+                    <p>
+                        Not everything has to be serious—sometimes humour says love best.
+                    </p>
+                    <p>
+                        “Happy Wife’s Day to the only woman who can boss me around and still get away with it.” <br>
+                        “They say marriage is a partnership. I just wish I had more shares in ours.” <br>
+                        “Happy Wife’s Day to my better half—let’s be honest, my much better half.” <br>
+                        “Behind every successful husband is a very tired wife. Thank you for being mine.”
+                    </p>
+                    <h2>How to Use These Quotes and Wishes</h2>
+                    <p>
+                        <span>Morning note:</span> Leave a small sticky note on her mirror with a sweet line. <br>
+                        Cake: Get a delicious and romantic cake for wife and get the quote or the wish written around the cake.
+                    </p>
+                    <p>
+                        <span>Text message:</span> Send her a romantic or funny message while she’s at work. <br>
+                        Social media post: Share a favourite picture with one of these quotes as a caption.
+                    </p>
+                    <p>
+                        <span>Greeting card:</span> Write a heartfelt wish that she’ll keep and cherish.
+                    </p>
+                    <h2>Why Wife’s Day Matters</h2>
+                    <p>
+                        In the rush of everyday life, it’s easy to forget to say the little things—thank you, I love you, I’m proud of you. Wife’s Day is a gentle nudge to slow down and celebrate the person who makes your world warmer, steadier, and filled with love. A heartfelt wife day quote or message can make her feel seen, valued, and cherished.
+                    </p>
+                    <p>
+                        Wife’s Day isn’t just another date on the calendar, it’s a reminder to celebrate the love, strength, and companionship of the woman who shares her life with you. Whether you choose a romantic wife day quote, a heartfelt wife day wish, or a playful message, the thought and sincerity behind your words will mean everything to her.
+                    </p>
+                    <p>
+                        So go ahead—pick the lines that speak your heart, and make this Wife’s Day truly unforgettable for her.
+                    </p>
+                    <div class="blog_section_right_close_button">
+                        <button id="blog-section-2-close-btn">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== BLOGS SECTION 3 ================= -->
+    <div class="blog_section_3">
+        <div class="blog_section_container">
+            <div class="blog_section_left">
+                <img src="assets/image 2.png" alt="Blog Section 3 Image">
+                <h2>29th July, 2025</h2>
+                <h2>
+                    Raksha Bandhan Celebration Ideas to Make the Day Truly Memorable
+                </h2>
+            </div>
+            <div class="blog_section_right">
+                <div class="blog_section_right_open_container" id="blog-section-3-right-open-container">
+                    <h3>Raksha Bandhan Celebration Ideas to Make the Day Truly Memorable</h3>
+                    <p>
+                        Raksha Bandhan is not just about tying a Rakhi on your brother’s wrist; it's about cherishing the special sibling bond you have with them. No matter if you live in the same house or in different cities, celebrating Raksha Bandhan deepens your connection. It's an opportunity to slow down and express love to your siblings.
+                    </p>
+                    <p>
+                        Why not try something different this year? Whether you are celebrating in person or online, we've compiled a list of thoughtful Rakhi celebration ideas, including online Rakhi celebration ideas and gifting suggestions to make your Raksha Bandhan special.
+                    </p>
+                    <h2>Personalised Rakhi and Sweet Delight</h2>
+                    <p>
+                        This one is one of the most heartfelt and creative Rakhi ideas. Make a Rakhi by yourself or customise one you've bought. Pair it with Theobroma’s Raksha Bandhan Chocolate Rochers Gift Box or Raksha Bandhan Mithai Confectionery Box and a thoughtful card. It is a tiny yet kind gesture (and tasty).
+                    </p>
+                    <h2>Cakes That Say It All</h2>
+                    <div class="blog_section_right_open_button">
+                        <button id="blog-section-3-open-btn">Click to Read</button>
+                    </div>
+                </div>
+                <div class="blog_section_right_close_container" id="blog-section-3-right-close-container">
+                    <h3>Raksha Bandhan Celebration Ideas to Make the Day Truly Memorable</h3>
+                    <p>
+                        Raksha Bandhan is not just about tying a Rakhi on your brother’s wrist; it's about cherishing the special sibling bond you have with them. No matter if you live in the same house or in different cities, celebrating Raksha Bandhan deepens your connection. It's an opportunity to slow down and express love to your siblings.
+                    </p>
+                    <p>
+                        Why not try something different this year? Whether you are celebrating in person or online, we've compiled a list of thoughtful Rakhi celebration ideas, including online Rakhi celebration ideas and gifting suggestions to make your Raksha Bandhan special.
+                    </p>
+                    <p>
+                        Personalised Rakhi and Sweet Delight
+                    </p>
+                    <p>
+                        This one is one of the most heartfelt and creative Rakhi ideas. Make a Rakhi by yourself or customise one you've bought. Pair it with The Dessert House’s Raksha Bandhan Chocolate Rochers Gift Box or Raksha Bandhan Mithai Confectionery Box and a thoughtful card. It is a tiny yet kind gesture (and tasty).
+                    </p>
+                    <p>
+                        Cakes That Say It All
+                    </p>
+                    <p>
+                        If food is your love language, a special cake is an absolute must-have. Try The Dessert House's Raksha Bandhan Kunafa Cake for a fusion touch Dubai-style, or our Raksha Bandhan Mix Berry Chocolate Cake for those who want a classic with a fruity punch.
+                    </p>
+                    <p>
+                        Too far away? Just order the cake online from our vast menu of delectable cakes and send the love to where they live. It's one of the best online Rakhi celebration ideas for siblings who live away.
+                    </p>
+                    <p>
+                        What better way than to dress in comfortable PJs and watch your favourite movies together! And to go perfectly well with the movie, serve the The Dessert House dessert board made with cupcakes, pastries, cookies, and don’t forget the gift—the Raksha Bandhan Mini Brownies Gift Box. For a more luxurious feel, consider gifting our Raksha Bandhan Celebration Gift Hamper Box.
+                    </p>
+                    <p>
+                        Virtual Celebrations with a Delicious Touch
+                    </p>
+                    <p>
+                        Not together with your sibling this Rakhi? Not a problem. Opt for virtual Rakhi celebration ideas such as a surprise doorstep delivery of the Rakhi, Raksha Bandhan Premium Gift Hamper Basket, and a cake. Simply buy cake online from The Dessert House. With a video call, a shared playlist, and dessert in hand, you'll feel closer in no time.
+                    </p>
+                    <p>
+                        Perfect Gift Hamper Exchange
+                    </p>
+                    <p>
+                        Up your gift-giving game with The Dessert House's limited-edition hampers and boxes. Whether you are going simple or crazy premium, you'll find something perfect:
+                    </p>
+                    <p>
+                        Gift Bags
+                    </p>
+                    <p>
+                        Raksha Bandhan Premium Gift Hamper Bag <br>
+                        Raksha Bandhan Luxury Gift Hamper Bag <br>
+                        Raksha Bandhan Indulgence Gift Hamper Bag
+                    </p>
+                    <p>
+                        Gift Boxes
+                    </p>
+                    <p>
+                        Raksha Bandhan Celebration Gift Hamper Box <br>
+                        Raksha Bandhan Premium Gift Hamper Box <br>
+                        Raksha Bandhan Luxury Gift Hamper Box <br>
+                        Raksha Bandhan Indulgence Gift Hamper Box
+                    </p>
+                    <p>
+                        Gift Hamper Baskets
+                    </p>
+                    <p>
+                        Raksha Bandhan Luxury Gift Hamper Basket <br>
+                        Raksha Bandhan Indulgence Gift Hamper Basket 
+                    </p>
+                    <p>
+                        Each one is personalised to reflect your bond and includes luxury treats such as brownies, chocolates, and gourmet snacks.
+                    </p>
+                    <p>
+                        Note: Our Raksha Bandhan special products will only be available for a short time, from August 1st to August 11th, 2025. Shop soon to surprise your loved ones with our limited period festive delights!
+                    </p>
+                    <div class="blog_section_right_close_button">
+                        <button id="blog-section-3-close-btn">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== BLOGS SECTION 4 ================= -->
+    <div class="blog_section_4">
+        <div class="blog_section_container">
+            <div class="blog_section_left">
+                <img src="assets/image 4.png" alt="Blog Section 4 Image">
+                <h2>29th July, 2025</h2>
+                <h2>Happy Wife Day Quotes, Wishes & Messages to Make Her Smile</h2>
+            </div>
+            <div class="blog_section_right">
+                <div class="blog_section_right_open_container" id="blog-section-4-right-open-container">
+                    <h3>Happy Wife Day Quotes, Wishes & Messages to Make Her Smile</h3>
+                    <p>
+                        Every love story is unique, but the bond between a husband and wife is something truly timeless. Wife’s Day is the perfect moment to pause, appreciate, and remind her how much she means to you. Words have a way of reaching the heart like nothing else, and sometimes a simple line can carry the weight of a thousand emotions. Whether you’re looking for Happy Wife Day quotes, heartfelt wishes, or short and sweet messages, here’s a collection to help you put your feelings into words.
+                    </p>
+                    <h2>Happy Wife Day Quotes</h2>
+                    <p>
+                        Here are some thoughtful wife day quotes you can share to express your gratitude and admiration:
+                    </p>
+                    <p>
+                        “A wife is not just a partner; she is the heart of the home and the soul of love.” <br>
+                        “Behind every happy man is a wife who believed in him even when he doubted himself.” <br>
+                        “A good wife brings joy to your life, strength to your struggles, and peace to your soul.” <br>
+                        “Marriage isn’t about finding someone you can live with—it’s about finding someone you can’t live without. That’s my wife.” <br>
+                        “A wife’s love is the most beautiful chapter in a man’s story.”
+                    </p>
+                    <div class="blog_section_right_open_button">
+                        <button id="blog-section-4-open-btn">Click to Read</button>
+                    </div>
+                </div>
+                <div class="blog_section_right_close_container" id="blog-section-4-right-close-container">
+                    <h3>Happy Wife Day Quotes, Wishes & Messages to Make Her Smile</h3>
+                    <p>
+                        Every love story is unique, but the bond between a husband and wife is something truly timeless. Wife’s Day is the perfect moment to pause, appreciate, and remind her how much she means to you. Words have a way of reaching the heart like nothing else, and sometimes a simple line can carry the weight of a thousand emotions. Whether you’re looking for Happy Wife Day quotes, heartfelt wishes, or short and sweet messages, here’s a collection to help you put your feelings into words.Every love story is unique, but the bond between a husband and wife is something truly timeless. Wife’s Day is the perfect moment to pause, appreciate, and remind her how much she means to you. Words have a way of reaching the heart like nothing else, and sometimes a simple line can carry the weight of a thousand emotions. Whether you’re looking for Happy Wife Day quotes, heartfelt wishes, or short and sweet messages, here’s a collection to help you put your feelings into words.
+                    </p>
+                    <h2>Happy Wife Day Quotes</h2>
+                    <p>
+                        Here are some thoughtful wife day quotes you can share to express your gratitude and admiration:
+                    </p>
+                    <p>
+                        “A wife is not just a partner; she is the heart of the home and the soul of love.” <br>
+                        “Behind every happy man is a wife who believed in him even when he doubted himself.” <br>
+                        “A good wife brings joy to your life, strength to your struggles, and peace to your soul.” <br>
+                        “Marriage isn’t about finding someone you can live with—it’s about finding someone you can’t live without. That’s my wife.” <br>
+                        “A wife’s love is the most beautiful chapter in a man’s story.”
+                    </p>
+                    <h2>Romantic Wife Day Quotes</h2>
+                    <p>
+                        If you want to add a little romance to her day, these words say it all:
+                    </p>
+                    <p>
+                        “My wife, my love, my forever—Happy Wife’s Day to the one who completes me.” <br>
+                        “Every love song suddenly makes sense when I think of you, my wife.” <br>
+                        “You are the wish I never knew I made but the one that came true anyway.” <br>
+                        “My favourite place in the world is by your side. Happy Wife’s Day.”
+                    </p>
+                    <h2>Wife Day Wishes</h2>
+                    <p>
+                        Simple wishes go a long way in making her feel loved. Here are some warm and heartfelt wife day wishes:
+                    </p>
+                    <p>
+                        “Happy Wife’s Day to the woman who makes my life brighter every single day.” <br>
+                        “You are not just my wife, you’re my best friend and greatest blessing. Wishing you endless happiness today and always.” <br>
+                        “To my partner in love and in life—Happy Wife’s Day. Thank you for being everything I needed and more.” <br>
+                        “On Wife’s Day, I want you to know that no words can truly capture my love for you, but I’ll spend my life trying.” <br>
+                        “Wishing the most wonderful woman I know a Happy Wife’s Day. You deserve the world and more.”
+                    </p>
+                    <h2>Short Wife Day Messages</h2>
+                    <p>
+                        Sometimes short and sweet is just right. These wife day messages can fit into a text, note, or card:
+                    </p>
+                    <p>
+                        “Happy Wife’s Day, my love. You’re my forever.” <br>
+                        “To my heart, my soul, my wife—thank you for being you.” <br>
+                        “Life is beautiful because you’re in it. Happy Wife’s Day.” <br>
+                        “Every day with you feels like a gift. Today is my turn to celebrate you.” <br>
+                        “Happy Wife’s Day. You’re the reason my world feels complete.”
+                    </p>
+                    <h2>Funny Wife Day Quotes</h2>
+                    <p>
+                        Not everything has to be serious—sometimes humour says love best.
+                    </p>
+                    <p>
+                        “Happy Wife’s Day to the only woman who can boss me around and still get away with it.” <br>
+                        “They say marriage is a partnership. I just wish I had more shares in ours.” <br>
+                        “Happy Wife’s Day to my better half—let’s be honest, my much better half.” <br>
+                        “Behind every successful husband is a very tired wife. Thank you for being mine.”
+                    </p>
+                    <h2>How to Use These Quotes and Wishes</h2>
+                    <p>
+                        <span>Morning note:</span> Leave a small sticky note on her mirror with a sweet line. <br>
+                        Cake: Get a delicious and romantic cake for wife and get the quote or the wish written around the cake.
+                    </p>
+                    <p>
+                        <span>Text message:</span> Send her a romantic or funny message while she’s at work. <br>
+                        Social media post: Share a favourite picture with one of these quotes as a caption.
+                    </p>
+                    <p>
+                        <span>Greeting card:</span> Write a heartfelt wish that she’ll keep and cherish.
+                    </p>
+                    <h2>Why Wife’s Day Matters</h2>
+                    <p>
+                        In the rush of everyday life, it’s easy to forget to say the little things—thank you, I love you, I’m proud of you. Wife’s Day is a gentle nudge to slow down and celebrate the person who makes your world warmer, steadier, and filled with love. A heartfelt wife day quote or message can make her feel seen, valued, and cherished.
+                    </p>
+                    <p>
+                        Wife’s Day isn’t just another date on the calendar, it’s a reminder to celebrate the love, strength, and companionship of the woman who shares her life with you. Whether you choose a romantic wife day quote, a heartfelt wife day wish, or a playful message, the thought and sincerity behind your words will mean everything to her.
+                    </p>
+                    <p>
+                        So go ahead—pick the lines that speak your heart, and make this Wife’s Day truly unforgettable for her.
+                    </p>
+                    <div class="blog_section_right_close_button">
+                        <button id="blog-section-4-close-btn">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== FOOTER ================= -->
+    <footer>
+        <div class="footer_section_1_container">
+            <h2>Quick Links</h2>
+            <div class="header_section_2_waves"></div>
+        </div>
+        <div class="footer_section_2_container">
+            <img src="assets/footer_background_image.png" alt="Footer Background">
+            <div class="footer_section_2_part_1">
+                <img src="assets/Group 8.png" alt="Logo" onclick="window.location.href='index.html'">
+                <h2>The Dessert House</h2>
+            </div>
+            <div class="footer_section_2_part_2">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="desserts.html">Desserts</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer_section_2_part_3">
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms and Conditions</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer_section_2_part_4">
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>+91 987 654 3210</h3>
+                </div>
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>Contact@thedesserthouse.in</h3>
+                </div>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-youtube" style="color: red;"></i>
+                    <i class="fa-brands fa-facebook" style="color: #1877f2;"></i>
+                    <i class="fa-brands fa-square-instagram" style="color: #fb5245;"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_section_3_container">
+            <p>2024@thedesserthousein</p>
+        </div>
+    </footer>
+
+    <!-- ==================== JS ================= -->
+    <script src="script.js"></script>
+</body>
+</html>

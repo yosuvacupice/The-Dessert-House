@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dessert house</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- ===================== HEADER ================= -->
+    <header>
+        <div class="header_container">
+            <div class="header_container_left">
+                <img src="assets/Group 8.png" alt="Logo" onclick="window.location.href='index.html'">
+                <h2>The Dessert House</h2>
+            </div>
+            <div class="header_container_right">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li id="desserts-open-div"><a href="#">Desserts</a></li>
+                    <div id="desserts-div" class="hidden">
+                        <ul>
+                            <li><a href="desserts.html">All Desserts</a></li>
+                            <li><a href="pastries.html">Pastry</a></li>
+                            <li><a href="brownies.html">Brownies</a></li>
+                            <li><a href="tart.html">Tart</a></li>
+                            <li><a href="tea.html">Tea Cake</a></li>
+                            <li><a href="cup.html">Cup Cake</a></li>
+                            <li><a href="jar.html">Jar Cake</a></li>
+                            <li><a href="combos.html">Combos</a></li>
+                        </ul>
+                    </div>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="header_search_box">
+                    <input type="text" placeholder="Search" id="search-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <div class="header_search_suggestion" id="header-search-suggestion">
+                        <div>
+                            <button onclick="window.location.href='brownies.html'">Brownies</button>
+                            <button onclick="window.location.href='pastries.html'">Pastry</button>
+                        </div>
+                        <div>
+                            <button onclick="window.location.href='cup.html'">Cup cake</button>
+                            <button onclick="window.location.href='tart.html'">Tart</button>
+                        </div>
+                        <div>
+                            <button onclick="window.location.href='tea.html'">Tea cake</button>
+                            <button onclick="window.location.href='jar.html'">Jar cake</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="header_button" id="header-open-login">Log In / Sign Up</button>
+                <div id="header-open-login-popup">
+                    <div class="header_login_content">
+                        <span id="header-login-closeBtn">&times;</span>
+                        <h2>Login / Sign Up</h2>
+                        <input type="email" placeholder="Enter Email ID" id="header-login-change-placeholder-txt">
+                        <div class="header_login_change">
+                            <button class="header_login_change_btn" id="header-login-change-txt">With Mobile</button>
+                        </div>
+                        <button>Get OTP<i class="fa-solid fa-arrow-right"></i></button>
+                        <p>
+                            By continuing I agree to the Dessert House's Terms and Conditions and Privacy Policy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== PRIVACY SECTION ================= -->
+    <div class="privacy_section">
+        <h2>Privacy Policy – The Dessert House</h2>
+        <p>Note: This Privacy Policy may change at any time without prior notice. Please review it periodically.</p>
+        <div class="privacy_container">
+            <p>
+                By visiting or using our Website, you agree to the practices described below. If you do not agree, please do not use our Website. <br>
+                This Privacy Policy is part of and subject to our Terms of Use.
+            </p>
+            <h2>Information We Collect</h2>
+            <ul>When you order, register, or interact with our Website/App, we may collect:
+                <li>Name, Email address, Phone number</li>
+                <li>Receiver’s name and Delivery address</li>
+                <li>Billing address and Payment details</li>
+                <li>Other details to help serve you better</li>
+            </ul>
+            <h2>How We Use Your Information</h2>
+            <ul>We use the collected information to:
+                <li>Personalize your shopping experience</li>
+                <li>Improve our website and services</li>
+                <li>Process orders and payments</li>
+                <li>Respond to customer service requests</li>
+                <li>Run promotions, contests, or surveys</li>
+                <li>Request ratings & reviews of products/services</li>
+                <li>Send transactional & promotional messages via Email, SMS, WhatsApp, or Calls</li>
+                <li>Follow up after inquiries (chat, email, phone)</li>
+            </ul>
+            <h2>How We Protect Your Information</h2>
+            <ul>
+                <li>Our Website is regularly scanned for vulnerabilities and malware.</li>
+                <li>Personal data is stored behind secure networks, accessible only by authorized staff.</li>
+                <li>Sensitive data (e.g., payment info) is encrypted using SSL (Secure Socket Layer) technology.</li>
+                <li>All payments are processed securely through third-party payment gateways.</li>
+                <li>We do not store card details on our servers.</li>
+            </ul>
+            <h2>Cookies</h2>
+            <ul>Yes, we use cookies to:
+                <li>Remember items in your shopping cart</li>
+                <li>Save your preferences for future visits</li>
+                <li>Analyze site traffic and interactions</li>You can disable cookies via your browser settings, but some features may not work properly. You will still be able to place orders.
+            </ul>
+            <h2>Third-Party Disclosure</h2>
+            <ul>We may use your email to:
+                <li>We do not sell, trade, or share your personal information with outside parties.</li>
+                <li>We do not host third-party products/services on our Website.</li>
+            </ul>
+            <h2>Emails and Marketing</h2>
+            <ul>We may use your email to:
+                <li>Send order updates and information</li>
+                <li>Respond to inquiries</li>
+                <li>Share promotions and product updates</li>
+                <li>You can unsubscribe anytime by clicking the link at the bottom of our emails or by writing to us at <a href="#">care@thedesserthouse.com.</a></li>
+            </ul>
+            <p>If you have any questions about this Privacy Policy:</p>
+            <p>
+                The Dessert House <br>
+                No. 123, Karaikudi, Tamil Nadu, India <br> 
+                +91-987 654 3210 <br>
+                <a href="#">care@thedesserthouse.com.</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ===================== FOOTER ================= -->
+    <footer>
+        <div class="footer_section_1_container">
+            <h2>Quick Links</h2>
+            <div class="header_section_2_waves"></div>
+        </div>
+        <div class="footer_section_2_container">
+            <img src="assets/footer_background_image.png" alt="Footer Background">
+            <div class="footer_section_2_part_1">
+                <img src="assets/Group 8.png" alt="Logo" onclick="window.location.href='index.html'">
+                <h2>The Dessert House</h2>
+            </div>
+            <div class="footer_section_2_part_2">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="desserts.html">Desserts</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer_section_2_part_3">
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms and Conditions</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer_section_2_part_4">
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>+91 987 654 3210</h3>
+                </div>
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>Contact@thedesserthouse.in</h3>
+                </div>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-youtube" style="color: red;"></i>
+                    <i class="fa-brands fa-facebook" style="color: #1877f2;"></i>
+                    <i class="fa-brands fa-square-instagram" style="color: #fb5245;"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_section_3_container">
+            <p>2024@thedesserthousein</p>
+        </div>
+    </footer>
+
+    <!-- ==================== JS ================= -->
+    <script src="script.js"></script>
+</body>
+</html>
